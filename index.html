@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Towny Guide</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f5f7fa;
+    color:#222;
+}
+
+header{
+    background:white;
+    text-align:center;
+    padding:80px 20px;
+    box-shadow:0 2px 20px rgba(0,0,0,.08);
+}
+
+header h1{
+    font-size:70px;
+    font-weight:900;
+    color:#111;
+    letter-spacing:4px;
+}
+
+header p{
+    margin-top:15px;
+    font-size:22px;
+    color:#666;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.info-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    margin-bottom:30px;
+}
+
+.info-box h2{
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.info-box p{
+    font-size:18px;
+    color:#444;
+}
+
+.section{
+    background:white;
+    margin-bottom:30px;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.section h2{
+    font-size:32px;
+    margin-bottom:20px;
+    color:#111;
+}
+
+.command{
+    background:#f8fafc;
+    border-left:5px solid #2563eb;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:12px;
+}
+
+.command code{
+    color:#2563eb;
+    font-weight:700;
+    font-size:16px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#777;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>TOWNY GUIDE</h1>
+    <p>Полное руководство по плагину Towny</p>
+</header>
+
+<div class="container">
+
+<div class="info-box">
+    <h2>Что такое Towny?</h2>
+    <p>
+        Towny — это плагин для Minecraft, который позволяет создавать города,
+        приглашать жителей, расширять территории, покупать участки и строить
+        собственные государства вместе с друзьями.
+    </p>
+</div>
+
+<div class="section">
+    <h2>Команды жителя (персональные)</h2>
+
+    <div class="command"><code>/resident</code> — Посмотреть свою статистику, баланс и город.</div>
+
+    <div class="command"><code>/resident friend add [ник]</code> — Добавить игрока в список друзей.</div>
+
+    <div class="command"><code>/resident friend remove [ник]</code> — Удалить игрока из списка друзей.</div>
+
+    <div class="command"><code>/resident set mode map</code> — Включить постоянное отображение карты чанков в чате при ходьбе.</div>
+
+    <div class="command"><code>/resident spawn</code> — Телепортироваться на спавн своего города.</div>
+</div>
+
+<div class="section">
+    <h2>Команды управления городом</h2>
+
+    <div class="command"><code>/town</code> — Показать общую информацию о вашем городе.</div>
+
+    <div class="command"><code>/town online</code> — Список жителей города, которые сейчас в сети.</div>
+
+    <div class="command"><code>/town leave</code> — Навсегда покинуть город.</div>
+
+    <div class="command"><code>/town deposit [сумма]</code> — Положить деньги со своего баланса в казну города.</div>
+
+    <div class="command"><code>/town withdraw [сумма]</code> — Снять деньги из казны города (доступно только мэру).</div>
+
+    <div class="command"><code>/town list</code> — Список всех городов на сервере.</div>
+
+    <div class="command"><code>/town spawn [название]</code> — Телепортироваться в указанный город (если он публичный).</div>
+</div>
+
+<div class="section">
+    <h2>Команды для мэра</h2>
+
+    <div class="command"><code>/town create [название]</code> — Основать новый город в текущем чанке.</div>
+
+    <div class="command"><code>/town add [ник]</code> — Отправить игроку приглашение на вступление в город.</div>
+
+    <div class="command"><code>/town kick [ник]</code> — Исключить игрока из города.</div>
+
+    <div class="command"><code>/town claim</code> — Захватить чанк, в котором вы стоите.</div>
+
+    <div class="command"><code>/town unclaim</code> — Отказаться от владения текущим чанком.</div>
+
+    <div class="command"><code>/town say [сообщение]</code> — Отправить объявление всем жителям города.</div>
+
+    <div class="command"><code>/town set board [текст]</code> — Установить сообщение дня.</div>
+
+    <div class="command"><code>/town set mayor [ник]</code> — Передать должность мэра другому игроку.</div>
+
+    <div class="command"><code>/town delete</code> — Полностью удалить город.</div>
+</div>
+
+<div class="section">
+    <h2>Команды для работы с участками (плотами)</h2>
+
+    <div class="command"><code>/plot claim</code> — Выкупить участок, который выставлен на продажу.</div>
+
+    <div class="command"><code>/plot unclaim</code> — Отказаться от владения своим участком.</div>
+
+    <div class="command"><code>/plot forsale [цена]</code> — Выставить участок на продажу для жителей города.</div>
+
+    <div class="command"><code>/plot notforsale</code> — Снять участок с продажи.</div>
+
+    <div class="command"><code>/plot set perm [on/off]</code> — Включить или выключить права на строительство на своем участке.</div>
+
+    <div class="command"><code>/plot toggle pvp</code> — Включить или выключить PvP на конкретном участке.</div>
+</div>
+
+</div>
+
+<footer>
+    © 2025 Towny Guide
+</footer>
+
+</body>
+</html>
